@@ -1,0 +1,27 @@
+# Build & CMake / Qt Creator artifacts
+build/
+build-*/
+Desktop_Qt_*/
+CMakeLists.txt.user*
+*.user
+*.user.*
+*.autosave
+
+# Compiled binaries, libraries, and object files
+*.exe
+*.dll
+*.obj
+*.o
+*.a
+*.lib
+*.exp
+*.pdb
+*.ilk
+
+# Local runtime database & user-uploaded images
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+resources/
+icon_exports/
